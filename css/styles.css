@@ -531,6 +531,52 @@ main {
     color: var(--acento);
 }
 
+/* Herramientas agrupadas por área */
+.herramientas {
+    display: grid;
+    gap: 14px;
+    max-width: 820px;
+}
+
+.herramientas > div {
+    display: grid;
+    gap: 8px;
+}
+
+.herramientas dt {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--acento);
+}
+
+@media (min-width: 700px) {
+    .herramientas > div {
+        grid-template-columns: 170px 1fr;
+        align-items: baseline;
+    }
+}
+
+/* Logros dentro de la línea de tiempo */
+.linea-tiempo .logros {
+    margin: 10px 0 0;
+    padding-left: 1.2em;
+    color: var(--texto-suave);
+    font-size: 15px;
+}
+
+.linea-tiempo .logros li {
+    padding: 0;
+    margin-bottom: 4px;
+}
+
+.linea-tiempo .logros li::before {
+    content: none;
+}
+
+.linea-tiempo .logros li::marker {
+    color: var(--acento);
+}
+
 /* Tarjetas de proyectos */
 .tarjetas {
     display: grid;
